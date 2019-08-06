@@ -13,3 +13,10 @@ From the CFA materials:
 1. Create a user-friendly “Know Your Rights” site about criminal record relief
 2. Journey mapping/process mapping criminal record relief (i.e., expungement, sealing, dismissal, reduction, etc.) process in your Brigade location
 3. Create a services usability scorecard, which evaluates the services available to people seeking criminal record relief (i.e., expungement, sealing, dismissal, reduction, etc.)"
+
+
+C4A does not yet (8/6) have specific guidance on what these activities entail:
+"Guide to executing each action (coming)
+These resources will include step by step guides for how to execute these actions, how to divide up folks with different skillsets, prototypes of each action, and tech tools to support execution."
+... this is problematic, as we have to figure out soonish how our own event is going to go down.
+
