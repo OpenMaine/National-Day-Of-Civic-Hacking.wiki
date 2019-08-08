@@ -11,11 +11,11 @@ From the CFA materials:
 
 **_"The prioritized actions are:_**
 
-**_1. Create a user-friendly “Know Your Rights” site about criminal record relief_** ([Wiki page for this project](https://github.com/OpenMaine/National-Day-Of-Civic-Hacking/wiki/Create-a-user-friendly-%E2%80%9CKnow-Your-Rights%E2%80%9D-site-about-criminal-record-relief))
+**_1. Create a user-friendly “Know Your Rights” site about criminal record relief_** ([Wiki page for this project](https://github.com/OpenMaine/National-Day-Of-Civic-Hacking/wiki/1.-Create-a-user-friendly-%E2%80%9CKnow-Your-Rights%E2%80%9D-site-about-criminal-record-relief))
 
-**_2. Journey mapping/process mapping criminal record relief (i.e., expungement, sealing, dismissal, reduction, etc.) process in your Brigade location_** [(Wiki page for this project)](https://github.com/OpenMaine/National-Day-Of-Civic-Hacking/wiki/Journey-mapping-process-mapping-criminal-record-relief)
+**_2. Journey mapping/process mapping criminal record relief (i.e., expungement, sealing, dismissal, reduction, etc.) process in your Brigade location_** [(Wiki page for this project)](https://github.com/OpenMaine/National-Day-Of-Civic-Hacking/wiki/2.-Journey-mapping-process-mapping-criminal-record-relief)
 
-**_3. Create a services usability scorecard, which evaluates the services available to people seeking criminal record relief (i.e., expungement, sealing, dismissal, reduction, etc.)"_** [(Wiki page for this project)](https://github.com/OpenMaine/National-Day-Of-Civic-Hacking/wiki/Create-a-services-usability-scorecard)
+**_3. Create a services usability scorecard, which evaluates the services available to people seeking criminal record relief (i.e., expungement, sealing, dismissal, reduction, etc.)"_** [(Wiki page for this project)](https://github.com/OpenMaine/National-Day-Of-Civic-Hacking/wiki/3.-Create-a-services-usability-scorecard)
 
 
 C4A does not yet (8/6) have specific guidance on what these activities entail:
